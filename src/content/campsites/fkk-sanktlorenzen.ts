@@ -33,7 +33,7 @@ const fkkSanktlorenzen: CampsiteConfig = {
     {
       title: "Gelebte Gemeinschaft",
       text: "Im Vereinshaus trifft sich eine bunte Runde zu Spieleabenden und Festen — Pokale und Kinderbilder erzählen von über vier Jahrzehnten Vereinsleben.",
-      image: { src: `${IMG}/gallery-eb628070f9.webp`, alt: "Gemütlicher Aufenthaltsraum im Vereinshaus mit Pokalen und Kinderbildern" },
+      image: { src: `${IMG}/gallery-73cfca5378.webp`, alt: "Geburtstagsfeier im Vereinshaus mit Sektflasche und Mitgliedern um den gedeckten Tisch" },
     },
     {
       title: "Vereinshaus mit neuer Küche",
@@ -79,12 +79,12 @@ const fkkSanktlorenzen: CampsiteConfig = {
       {
         title: "Gemeinschaftsgriller",
         text: "Am Gemeinschaftsgriller treffen sich Mitglieder und Gäste zu Grillfesten, Sonnwendfeiern und gemütlichen Abenden im Freien.",
-        image: { src: `${IMG}/gallery-ddee624bce.webp`, alt: "Würste auf dem Gemeinschaftsgriller am Vereinsgelände" },
+        image: { src: `${IMG}/gallery-fc5a243350.webp`, alt: "Gegrillte Rippchen auf Tellern beim sommerlichen Grillfest, Biertische und Berglandschaft im Hintergrund" },
       },
       {
         title: "Feste & Feiern",
         text: "Ob Steckerlfisch, Osterfeuer oder Sommerfest — bei der Glücklichen Freizeit wird das Vereinsjahr gemeinsam und ungezwungen gefeiert.",
-        image: { src: `${IMG}/gallery-8dd444c614.webp`, alt: "Steckerlfisch über dem offenen Feuer bei einem Vereinsfest" },
+        image: { src: `${IMG}/gallery-8532ecf88f.webp`, alt: "Festtorte mit Schlagobers und Beeren beim Sommerfest im Freien, Mitglieder im Hintergrund" },
       },
     ],
   },
@@ -106,7 +106,7 @@ const fkkSanktlorenzen: CampsiteConfig = {
     tag: "April bis Oktober",
     images: [
       { src: `${IMG}/gallery-27d9950a60.webp`, alt: "Doppelter Regenbogen über dem Vereinsgelände im Mürztal" },
-      { src: `${IMG}/gallery-d16485eb3e.webp`, alt: "Voll ausgestattete Vereinsküche mit Mikrowelle und Kühlschrank" },
+      { src: `${IMG}/gallery-e2d70b0b48.webp`, alt: "Festlich dekorierter Bierkasten beim Vereinsfest im Sommer, Mitglieder an Biertischen und Berglandschaft im Hintergrund" },
       { src: `${IMG}/gallery-22aec08fac.webp`, alt: "Neue Küchenzeile mit Arbeitsfläche im Vereinshaus" },
     ],
   },
