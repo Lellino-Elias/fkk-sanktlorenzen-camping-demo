@@ -107,7 +107,7 @@ const fkkSanktlorenzen: CampsiteConfig = {
     images: [
       { src: `${IMG}/gallery-27d9950a60.webp`, alt: "Doppelter Regenbogen über dem Vereinsgelände im Mürztal" },
       { src: `${IMG}/gallery-e2d70b0b48.webp`, alt: "Festlich dekorierter Bierkasten beim Vereinsfest im Sommer, Mitglieder an Biertischen und Berglandschaft im Hintergrund" },
-      { src: `${IMG}/gallery-22aec08fac.webp`, alt: "Neue Küchenzeile mit Arbeitsfläche im Vereinshaus" },
+      { src: `${IMG}/gallery-6d1bbd5c6a.webp`, alt: "Mitglieder beim gemütlichen Beisammensein unter Bäumen auf dem Vereinsgelände im Sommer" },
     ],
   },
 
