@@ -74,17 +74,17 @@ const fkkSanktlorenzen: CampsiteConfig = {
       {
         title: "Tischtennis & Boccia",
         text: "Fordere jemanden an der Tischtennisplatte heraus, mess dich auf der Boccia-Anlage oder entspann einfach auf der Liegewiese — das Gelände lädt zum aktiven Durchatmen ein.",
-        image: { src: `${IMG}/gallery-48c25e1e1e.webp`, alt: "Tischtennisschläger an der Tischtennisplatte auf dem Vereinsgelände, Mitglieder im Hintergrund" },
+        image: { src: `${IMG}/gallery-cca92a7ffe.webp`, alt: "Grüner Weg entlang des blickdichten Sichtschutzzauns auf dem Vereinsgelände" },
       },
       {
         title: "Gemeinschaftsgriller",
         text: "Am Gemeinschaftsgriller treffen sich Mitglieder und Gäste zu Grillfesten, Sonnwendfeiern und gemütlichen Abenden im Freien.",
-        image: { src: `${IMG}/gallery-fc5a243350.webp`, alt: "Gegrillte Rippchen auf Tellern beim sommerlichen Grillfest, Biertische und Berglandschaft im Hintergrund" },
+        image: { src: `${IMG}/gallery-ddee624bce.webp`, alt: "Würstel und Rippchen auf dem Gemeinschaftsgriller" },
       },
       {
         title: "Feste & Feiern",
         text: "Ob Steckerlfisch, Osterfeuer oder Sommerfest — bei der Glücklichen Freizeit wird das Vereinsjahr gemeinsam und ungezwungen gefeiert.",
-        image: { src: `${IMG}/gallery-8532ecf88f.webp`, alt: "Festtorte mit Schlagobers und Beeren beim Sommerfest im Freien, Mitglieder im Hintergrund" },
+        image: { src: `${IMG}/gallery-8dd444c614.webp`, alt: "Steckerlfisch am offenen Feuer bei einem Vereinsfest" },
       },
     ],
   },
@@ -106,8 +106,8 @@ const fkkSanktlorenzen: CampsiteConfig = {
     tag: "April bis Oktober",
     images: [
       { src: `${IMG}/gallery-27d9950a60.webp`, alt: "Doppelter Regenbogen über dem Vereinsgelände im Mürztal" },
-      { src: `${IMG}/gallery-e2d70b0b48.webp`, alt: "Festlich dekorierter Bierkasten beim Vereinsfest im Sommer, Mitglieder an Biertischen und Berglandschaft im Hintergrund" },
-      { src: `${IMG}/gallery-6d1bbd5c6a.webp`, alt: "Mitglieder beim gemütlichen Beisammensein unter Bäumen auf dem Vereinsgelände im Sommer" },
+      { src: `${IMG}/gallery-d16485eb3e.webp`, alt: "Neu eingerichtete Vereinsküche mit modernen Schränken und Kühlschränken" },
+      { src: `${IMG}/gallery-e1cacafb89.webp`, alt: "Frisch renovierter Raum im Vereinshaus mit neuem Boden" },
     ],
   },
 
