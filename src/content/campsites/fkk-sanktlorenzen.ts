@@ -26,9 +26,9 @@ const fkkSanktlorenzen: CampsiteConfig = {
 
   pillars: [
     {
-      title: "Geschützt & ungestört",
-      text: "Ein rund drei Meter hoher, blickdichter Zaun umgibt das Gelände, das Tor ist rund um die Uhr verschlossen — hier bist du ganz unter dir.",
-      image: { src: `${IMG}/gallery-a2dcc2d8e1.webp`, alt: "Sichtgeschütztes Eingangstor zum Vereinsgelände der Glücklichen Freizeit" },
+      title: "Natur & Freiluft",
+      text: "Auf rund einem Hektar Grünfläche kannst du am Pool abkühlen, eine Boccia-Runde drehen oder einfach auf der Liegewiese in der Sonne entspannen — alles in der grünen Steiermark, weit weg vom Alltagslärm.",
+      image: { src: `${IMG}/gallery-6d1bbd5c6a.webp`, alt: "Vereinsmitglieder entspannen bei Sommerwetter an Picknicktischen unter alten Bäumen auf dem Vereinsgelände" },
     },
     {
       title: "Gelebte Gemeinschaft",
@@ -102,12 +102,12 @@ const fkkSanktlorenzen: CampsiteConfig = {
     heading: "Eindrücke vom Gelände",
     headingEmphasis: "Eindrücke",
     intro:
-      "Vom frisch sanierten Vereinshaus bis zum Regenbogen über dem Mürztal — ein paar Momente aus dem Vereinsleben der Glücklichen Freizeit.",
+      "Vom Regenbogen über dem Mürztal bis zu geselligen Grillfesten — ein paar Momente aus dem Vereinsleben der Glücklichen Freizeit.",
     tag: "April bis Oktober",
     images: [
       { src: `${IMG}/gallery-27d9950a60.webp`, alt: "Doppelter Regenbogen über dem Vereinsgelände im Mürztal" },
       { src: `${IMG}/gallery-d16485eb3e.webp`, alt: "Neu eingerichtete Vereinsküche mit modernen Schränken und Kühlschränken" },
-      { src: `${IMG}/gallery-e1cacafb89.webp`, alt: "Frisch renovierter Raum im Vereinshaus mit neuem Boden" },
+      { src: `${IMG}/gallery-fc5a243350.webp`, alt: "Gegrillte Rippchen auf dem Gemeinschaftsgriller, Sonnenschirme und Picknicktische im Grünen des Vereinsgeländes" },
     ],
   },
 
