@@ -74,7 +74,7 @@ const fkkSanktlorenzen: CampsiteConfig = {
       {
         title: "Tischtennis & Boccia",
         text: "Fordere jemanden an der Tischtennisplatte heraus, mess dich auf der Boccia-Anlage oder entspann einfach auf der Liegewiese — das Gelände lädt zum aktiven Durchatmen ein.",
-        image: { src: `${IMG}/gallery-cca92a7ffe.webp`, alt: "Grüner Weg entlang des blickdichten Sichtschutzzauns auf dem Vereinsgelände" },
+        image: { src: `${IMG}/gallery-48c25e1e1e.webp`, alt: "Tischtennisschläger auf dem Netz der Tischtennisplatte mit entspannten Mitgliedern im Vereinsgarten dahinter" },
       },
       {
         title: "Gemeinschaftsgriller",
